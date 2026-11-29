@@ -1,5 +1,5 @@
 {
-  "last_run_timestamp": 1795625792,
+  "last_run_timestamp": 1795965364,
   "published_posts": [
     {
       "id": "post-1",
@@ -45,6 +45,12 @@
       "title": "Beyond the Black Box: How to Evaluate AI Research Assistants for Trustworthy Citations",
       "topic": "AI Research Assistants That Cite Sources: How to Compare Accuracy, Traceability and Cost",
       "date": "2026-11-25"
+    },
+    {
+      "id": "post-9",
+      "title": "Architecting Your Second Brain: AI-Powered Knowledge Management for Engineers",
+      "topic": "The Best AI Note-Taking and Knowledge-Management Apps for Individuals and Teams",
+      "date": "2026-11-29"
     }
   ]
 }
