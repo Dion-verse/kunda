@@ -1,5 +1,5 @@
 {
-  "last_run_timestamp": 1795965364,
+  "last_run_timestamp": 1796279569,
   "published_posts": [
     {
       "id": "post-1",
@@ -51,6 +51,12 @@
       "title": "Architecting Your Second Brain: AI-Powered Knowledge Management for Engineers",
       "topic": "The Best AI Note-Taking and Knowledge-Management Apps for Individuals and Teams",
       "date": "2026-11-29"
+    },
+    {
+      "id": "post-10",
+      "title": "AI Email Assistants for Freelancers: Inbox Triage, Drafting and Follow-Ups Compared",
+      "topic": "AI Email Assistants for Freelancers: Inbox Triage, Drafting and Follow-Ups Compared",
+      "date": "2026-12-03"
     }
   ]
 }
