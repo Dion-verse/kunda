@@ -1,5 +1,5 @@
 {
-  "last_run_timestamp": 1796279569,
+  "last_run_timestamp": 1796570621,
   "published_posts": [
     {
       "id": "post-1",
@@ -57,6 +57,12 @@
       "title": "AI Email Assistants for Freelancers: Inbox Triage, Drafting and Follow-Ups Compared",
       "topic": "AI Email Assistants for Freelancers: Inbox Triage, Drafting and Follow-Ups Compared",
       "date": "2026-12-03"
+    },
+    {
+      "id": "post-11",
+      "title": "The Best AI Presentation Makers: Output Quality, Editing Control and Pricing Compared",
+      "topic": "The Best AI Presentation Makers: Output Quality, Editing Control and Pricing Compared",
+      "date": "2026-12-06"
     }
   ]
 }

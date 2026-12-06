@@ -1,6 +1,5 @@
 # KUNDA Official Editorial Topic Queue
 # Processed sequentially by scripts/generate_post.py and .github/workflows/autoblog.yml
-The Best AI Presentation Makers: Output Quality, Editing Control and Pricing Compared
 AI Customer-Support Platforms for Small Businesses: Chatbots, Shared Inboxes and Human Handoffs
 10 AI Automations a One-Person Business Can Implement Without Building a Complex System
 AI Agents vs Workflow Automation: Choosing Between Make, Zapier, n8n and Custom Code
