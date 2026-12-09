@@ -1,5 +1,5 @@
 {
-  "last_run_timestamp": 1796570621,
+  "last_run_timestamp": 1796847072,
   "published_posts": [
     {
       "id": "post-1",
@@ -63,6 +63,12 @@
       "title": "The Best AI Presentation Makers: Output Quality, Editing Control and Pricing Compared",
       "topic": "The Best AI Presentation Makers: Output Quality, Editing Control and Pricing Compared",
       "date": "2026-12-06"
+    },
+    {
+      "id": "post-12",
+      "title": "AI Customer Support Systems for Small Teams: Architecture and Human Handoffs",
+      "topic": "AI Customer-Support Platforms for Small Businesses: Chatbots, Shared Inboxes and Human Handoffs",
+      "date": "2026-12-09"
     }
   ]
 }
