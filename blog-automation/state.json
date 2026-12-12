@@ -1,5 +1,5 @@
 {
-  "last_run_timestamp": 1796847072,
+  "last_run_timestamp": 1797111905,
   "published_posts": [
     {
       "id": "post-1",
@@ -69,6 +69,12 @@
       "title": "AI Customer Support Systems for Small Teams: Architecture and Human Handoffs",
       "topic": "AI Customer-Support Platforms for Small Businesses: Chatbots, Shared Inboxes and Human Handoffs",
       "date": "2026-12-09"
+    },
+    {
+      "id": "post-13",
+      "title": "10 AI Automations a One-Person Business Can Implement Without Building a Complex System",
+      "topic": "10 AI Automations a One-Person Business Can Implement Without Building a Complex System",
+      "date": "2026-12-12"
     }
   ]
 }
