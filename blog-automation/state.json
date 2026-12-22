@@ -1,5 +1,5 @@
 {
-  "last_run_timestamp": 1797510931,
+  "last_run_timestamp": 1797946812,
   "published_posts": [
     {
       "id": "post-1",
@@ -81,6 +81,12 @@
       "title": "AI Agents vs Workflow Automation: Choosing Between Make, Zapier, n8n and Custom Code",
       "topic": "AI Agents vs Workflow Automation: Choosing Between Make, Zapier, n8n and Custom Code",
       "date": "2026-12-17"
+    },
+    {
+      "id": "post-15",
+      "title": "How to Calculate the Real Return on Investment of an AI Subscription",
+      "topic": "How to Calculate the Real Return on Investment of an AI Subscription",
+      "date": "2026-12-22"
     }
   ]
 }
