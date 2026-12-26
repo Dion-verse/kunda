@@ -1,6 +1,5 @@
 # KUNDA Official Editorial Topic Queue
 # Processed sequentially by scripts/generate_post.py and .github/workflows/autoblog.yml
-How to Build a Secure AI Workspace Across Documents, Email and Calendar
 The Best Email Marketing Platforms for Creators and Small Businesses: Features, Limits and Pricing
 The Best CRM Software for Freelancers and Small Teams: A Practical Comparison
 Marketing Automation for Small Businesses: Which Tasks Should You Automate First?
