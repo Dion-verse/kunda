@@ -1,6 +1,5 @@
 # KUNDA Official Editorial Topic Queue
 # Processed sequentially by scripts/generate_post.py and .github/workflows/autoblog.yml
-The Best CRM Software for Freelancers and Small Teams: A Practical Comparison
 Marketing Automation for Small Businesses: Which Tasks Should You Automate First?
 The Best SEO Platforms for Small Businesses: Keyword Research, Audits and Reporting Compared
 AI Writing Tools for Marketing Teams: Where They Save Time and Where Human Editing Still Matters
